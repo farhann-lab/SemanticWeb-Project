@@ -51,7 +51,7 @@
             {{-- Stage 1: Background Terjauh --}}
             <div data-parallax-layer="1" class="absolute inset-0 w-full h-full">
                 <img 
-                    src="{{ asset('img/1.png') }}" 
+                    src="{{ asset('img/1.webp') }}" 
                     alt="World Heritage Background" 
                     class="w-full h-full object-cover rounded-[32px] md:rounded-none"
                 />
@@ -61,7 +61,7 @@
             {{-- Layer 2: Midground Hutan --}}
             <div data-parallax-layer="2" class="absolute inset-0 w-full h-full">
                 <img 
-                    src="{{ asset('img/2.png') }}"  
+                    src="{{ asset('img/2.webp') }}"  
                     alt="Heritage Forest Layer" 
                     class="w-full h-full object-cover opacity-80"
                 />
@@ -99,7 +99,7 @@
             {{-- Layer 4: Foreground Terdekat --}}
             <div data-parallax-layer="4" class="absolute inset-0 w-full h-full pointer-events-none z-20">
                 <img 
-                    src="{{ asset('img/last layer.png') }}" 
+                    src="{{ asset('img/last layer.webp') }}" 
                     alt="Foreground Layer" 
                     class="w-full h-full object-cover opacity-100"
                 />
