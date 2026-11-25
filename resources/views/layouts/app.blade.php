@@ -35,6 +35,9 @@
         @else
             <x-explore.Footer />
         @endif
+
+        {{-- Global Floating Chatbot Widget --}}
+        <x-ChatWidget />
     @endif
 
 </body>

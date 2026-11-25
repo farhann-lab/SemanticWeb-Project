@@ -227,7 +227,7 @@
                 <div class="flex flex-col md:flex-row md:items-center justify-between gap-3">
                     <div class="flex items-center gap-3 flex-wrap">
                         <span class="text-[10px] font-extrabold px-2.5 py-1 rounded-full bg-primary text-on-primary uppercase tracking-widest">
-                            Index 02
+                            Explore
                         </span>
                         <span class="text-xs font-bold uppercase tracking-wider text-secondary">
                             Archival Exploration · SPARQL Graph Endpoint

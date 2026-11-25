@@ -104,7 +104,7 @@
             <section class="w-full bg-surface-container-low border border-gray-200 rounded-2xl px-6 py-3.5 mb-6">
                 <div class="flex flex-col md:flex-row md:items-center justify-between gap-3">
                     <div class="flex items-center gap-3 flex-wrap">
-                        <span class="text-[10px] font-extrabold px-2.5 py-1 rounded-full bg-primary text-on-primary uppercase tracking-widest">Index 02</span>
+                        <span class="text-[10px] font-extrabold px-2.5 py-1 rounded-full bg-primary text-on-primary uppercase tracking-widest">Explore</span>
                         <span class="text-xs font-bold uppercase tracking-wider text-secondary">Archival Exploration · SPARQL Graph Endpoint</span>
                     </div>
                     <div class="flex items-center gap-4 text-xs text-secondary">
@@ -286,6 +286,9 @@
     </main>
 
     <x-explore.Footer />
+
+    {{-- Global Floating Chatbot Widget --}}
+    <x-ChatWidget />
 
 </div>
 

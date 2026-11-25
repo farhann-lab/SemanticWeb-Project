@@ -67,6 +67,8 @@ Route::get('/statistics', [StatisticsController::class, 'index'])->name('statist
 
 // Image optimization proxy & WebP converter
 Route::get('/optimized-image', [ImageOptimizerController::class, 'optimize'])->name('image.optimize');
+// 7. Chatbot entry point (redirect to explore with popup open)
+Route::redirect('/chat', '/search?ask=1')->name('heritage.chat');
 
 // 8. Connectivity check (local only): /test-fuseki
 if (app()->environment('local')) {

@@ -420,6 +420,7 @@ class="relative z-50">
             <a href="{{ url('/map') }}"      class="text-base font-bold text-gray-950 py-2 border-b border-gray-100">Map</a>
             <a href="{{ url('/discover') }}" class="text-base font-bold text-gray-950 py-2 border-b border-gray-100">Discover</a>
             <a href="{{ url('/about') }}"    class="text-base font-bold text-gray-950 py-2">About</a>
+            <a href="{{ route('heritage.chat') }}">Chat</a>
         </nav>
     </div>
 
